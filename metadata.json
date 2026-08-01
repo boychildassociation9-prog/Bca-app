@@ -1,0 +1,7 @@
+{
+  "name": "bca Mbooster",
+  "description": "Official bca Mbooster app for Boy Child Association powering bcaboo.lovable.app with offline activity sync and seamless browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
