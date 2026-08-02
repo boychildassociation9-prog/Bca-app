@@ -47,7 +47,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
-import com.example.ui.theme.PurplePrimary
+import com.example.ui.theme.NavyPrimary
 
 @OptIn(ExperimentalMaterial3Api::class)
 @SuppressLint("SetJavaScriptEnabled")
@@ -128,7 +128,7 @@ fun BcaWebView(
                             Icon(
                                 imageVector = Icons.Default.CloudOff,
                                 contentDescription = null,
-                                tint = PurplePrimary,
+                                tint = NavyPrimary,
                                 modifier = Modifier.size(56.dp)
                             )
                             Spacer(modifier = Modifier.height(16.dp))
@@ -136,7 +136,7 @@ fun BcaWebView(
                                 text = "Operating in Offline Cache Mode",
                                 style = MaterialTheme.typography.titleMedium.copy(
                                     fontWeight = FontWeight.Bold,
-                                    color = PurplePrimary
+                                    color = NavyPrimary
                                 )
                             )
                             Spacer(modifier = Modifier.height(8.dp))
@@ -153,7 +153,7 @@ fun BcaWebView(
                                     hasLoadError = false
                                     webViewInstance?.reload()
                                 },
-                                colors = ButtonDefaults.buttonColors(containerColor = PurplePrimary),
+                                colors = ButtonDefaults.buttonColors(containerColor = NavyPrimary),
                                 modifier = Modifier.testTag("retry_offline_button")
                             ) {
                                 Icon(

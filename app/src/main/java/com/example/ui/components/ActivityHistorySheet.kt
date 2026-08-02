@@ -47,7 +47,7 @@ import androidx.compose.ui.unit.sp
 import com.example.data.UserActivityLog
 import com.example.ui.theme.OfflineOrange
 import com.example.ui.theme.OnlineGreen
-import com.example.ui.theme.PurplePrimary
+import com.example.ui.theme.NavyPrimary
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -86,7 +86,7 @@ fun ActivityHistorySheet(
                     Icon(
                         imageVector = Icons.Default.History,
                         contentDescription = null,
-                        tint = PurplePrimary,
+                        tint = NavyPrimary,
                         modifier = Modifier.size(26.dp)
                     )
                     Spacer(modifier = Modifier.width(8.dp))
@@ -95,7 +95,7 @@ fun ActivityHistorySheet(
                             text = "Activity & Auto-Sync Center",
                             style = MaterialTheme.typography.titleMedium.copy(
                                 fontWeight = FontWeight.Bold,
-                                color = PurplePrimary
+                                color = NavyPrimary
                             )
                         )
                         Text(
@@ -118,7 +118,7 @@ fun ActivityHistorySheet(
                 Button(
                     onClick = onSyncNow,
                     enabled = isOnline,
-                    colors = ButtonDefaults.buttonColors(containerColor = PurplePrimary),
+                    colors = ButtonDefaults.buttonColors(containerColor = NavyPrimary),
                     modifier = Modifier
                         .weight(1f)
                         .testTag("manual_sync_button")
@@ -226,7 +226,7 @@ fun ActivityLogItem(
                         text = log.actionType.replace("_", " "),
                         style = MaterialTheme.typography.labelLarge.copy(
                             fontWeight = FontWeight.Bold,
-                            color = PurplePrimary
+                            color = NavyPrimary
                         )
                     )
                     Text(
